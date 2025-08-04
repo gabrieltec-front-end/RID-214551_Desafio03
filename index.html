@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testando a lista de tarafefas final DNC</title>
+    <link rel="stylesheet" href="estilo.css">
+   <script src="./script-full.js"></script>
+</head>
+<body>
+    <main>
+        <h1>
+            Board de tarefas
+        </h1>
+        <section id="atribuir">
+            <form id="formulario">
+                <input id="tarefa"  required  placeholder="Nome da tarefa">
+            <input id="etiqueta" required placeholder="Etiqueta"> 
+            <button type="submit" class="enviar">+</button>
+
+            </form>
+            
+        </section>
+        <section>
+            <ul id="listas">
+           
+
+            </ul>
+
+
+
+        </section>
+
+        <footer ><button class="enviar" onclick="removerTarefa()">Remover Tarefas</button></footer>
+        <div id="contador"><span id="checadas">0</span>/<span id="tarefas">0</span> Tarefas concluidas</div>
+       
+       
+        
+    </main>
+     
+</body>
+</html>
